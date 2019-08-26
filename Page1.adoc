@@ -1,3 +1,0 @@
-= Page 1 
-
-Some description about powershell.
